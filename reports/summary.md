@@ -1,6 +1,6 @@
-# Salesforce Job Demand — 2026-W48 (run 2026-11-23)
+# Salesforce Job Demand — 2026-W49 (run 2026-11-30)
 
-**485** open Salesforce ecosystem postings tracked across **87** company career feeds · **345** new this run · **23** closed · history: 2 week(s)
+**337** open Salesforce ecosystem postings tracked across **80** company career feeds · **142** new this run · **297** closed · history: 3 week(s)
 
 > ℹ️ Trends and time-to-close become reliable after ~4–8 weekly runs. Until then, focus on the *open* counts and the portal ranking.
 
@@ -8,93 +8,97 @@
 
 | Cloud | Open | New | Closed | WoW | Trend | Median days to close | Top countries |
 |---|---:|---:|---:|---|---|---:|---|
-| OmniStudio / Vlocity (Industries tech) | 19 | 12 | 1 | ▲ +217% | ▁█ | – | India 9, United States 3, Remote 2 |
-| Health Cloud | 15 | 12 | 0 | ▲ +400% | ▁█ | – | India 7, United States 2, Remote 2 |
-| Life Sciences Cloud | 15 | 14 | 0 | ▲ +1400% | ▁█ | – | India 4, United States 2, Switzerland 2 |
-| Financial Services Cloud | 8 | 6 | 3 | ▲ +60% | ▁█ | – | United States 4, Ireland 2, Costa Rica 1 |
-| Education Cloud | 6 | 4 | 0 | new |  | – | Remote 2, Ireland 2, India 1 |
-| Public Sector Solutions | 5 | 2 | 0 | new |  | – | United States 1, Remote 1, Australia 1 |
-| Manufacturing Cloud | 3 | 2 | 0 | new |  | – | Ireland 2, India 1 |
-| Automotive Cloud | 3 | 2 | 0 | new |  | – | India 1, Philippines 1, United States 1 |
-| Nonprofit Cloud | 2 | 1 | 0 | new |  | – | Argentina 1, Netherlands 1 |
-| Consumer Goods Cloud | 1 | 1 | 0 | new |  | – | Singapore 1 |
-| Communications Cloud | 1 | 0 | 1 | ▼ -50% | █▁ | – | Remote 1 |
-| Media Cloud | 1 | 1 | 0 | new |  | – | United States 1 |
-| Insurance (FSC/Industries) | 1 | 1 | 0 | new |  | – | United Kingdom 1 |
+| OmniStudio / Vlocity (Industries tech) | 10 | 3 | 13 | ▼ -47% | ▁█▃ | 31 (n=13) | India 7, United States 2, Australia 1 |
+| Financial Services Cloud | 8 | 1 | 5 | ▬ +0% | ▁██ | 28 (n=5) | United States 4, India 3, Costa Rica 1 |
+| Life Sciences Cloud | 6 | 3 | 13 | ▼ -60% | ▁█▃ | 31 (n=13) | Canada 2, United States 1, India 1 |
+| Health Cloud | 5 | 2 | 12 | ▼ -67% | ▁█▂ | 31 (n=12) | United States 2, Canada 2, India 1 |
+| Manufacturing Cloud | 3 | 2 | 3 | ▬ +0% | ▄▄ | – | India 2, United States 1 |
+| Automotive Cloud | 3 | 1 | 2 | ▬ +0% | ▄▄ | – | India 2, United States 1 |
+| Education Cloud | 3 | 1 | 4 | ▼ -50% | █▁ | – | India 3 |
+| Consumer Goods Cloud | 2 | 2 | 1 | ▲ +100% | ▁█ | – | India 2 |
+| Communications Cloud | 2 | 1 | 0 | ▲ +100% | █▁█ | – | United Arab Emirates 1, India 1 |
+| Public Sector Solutions | 2 | 0 | 2 | ▼ -60% | █▁ | – | India 1, Brazil 1 |
+| Nonprofit Cloud | 2 | 2 | 1 | ▬ +0% | ▄▄ | – | United States 1, Unknown 1 |
+| Net Zero Cloud | 1 | 0 | 0 | new |  | – | India 1 |
+| Media Cloud | 0 | 0 | 1 | ▼ -100% | █▁ | – |  |
+| Insurance (FSC/Industries) | 0 | 0 | 1 | ▼ -100% | █▁ | – |  |
 
-_No postings this week:_ Energy & Utilities Cloud, Net Zero Cloud
+_No postings this week:_ Energy & Utilities Cloud
 
 ## ☁️ Core, Data & AI, Platform
 
 | Cloud | Open | New | Closed | WoW | Trend | Median days to close | Top countries |
 |---|---:|---:|---:|---|---|---:|---|
-| Agentforce / Einstein | 211 | 179 | 9 | ▲ +486% | ▁█ | 7 (n=9) | United States 69, India 32, Unknown 15 |
-| Service Cloud | 122 | 84 | 4 | ▲ +221% | ▁█ | – | India 42, United States 21, Philippines 7 |
-| Data Cloud | 117 | 90 | 3 | ▲ +368% | ▁█ | – | United States 26, India 26, Remote 7 |
-| Platform Development (Apex/LWC) | 95 | 58 | 3 | ▲ +150% | ▁█ | – | India 44, United States 16, Italy 6 |
-| Marketing Cloud | 94 | 71 | 3 | ▲ +276% | ▁█ | – | India 28, United States 17, Brazil 5 |
-| Sales Cloud | 86 | 62 | 2 | ▲ +258% | ▁█ | – | India 33, United States 14, Mexico 7 |
-| MuleSoft | 75 | 58 | 2 | ▲ +369% | ▁█ | – | United States 23, India 19, Unknown 7 |
-| Tableau / CRM Analytics | 63 | 34 | 2 | ▲ +110% | ▁█ | – | United States 23, India 7, Ireland 4 |
-| Salesforce (no specific cloud) | 55 | 39 | 2 | ▲ +112% | ▁█ | – | Unknown 20, India 9, United States 9 |
-| Experience Cloud | 48 | 30 | 2 | ▲ +200% | ▁█ | – | India 19, United States 8, Remote 4 |
-| Revenue Cloud / CPQ | 40 | 24 | 1 | ▲ +135% | ▁█ | – | United States 11, India 9, Mexico 4 |
-| Commerce Cloud | 27 | 21 | 0 | ▲ +440% | ▁█ | – | United States 6, India 5, Japan 4 |
-| Field Service | 25 | 25 | 0 | new |  | – | India 12, United States 3, Mexico 3 |
-| Slack Platform | 4 | 4 | 0 | new |  | – | United States 3, Australia 1 |
+| Agentforce / Einstein | 143 | 88 | 160 | ▼ -32% | ▁█▅ | 20 (n=166) | India 34, United States 27, Unknown 14 |
+| Data Cloud | 82 | 43 | 79 | ▼ -30% | ▁█▅ | 27 (n=81) | India 17, United States 15, Unknown 6 |
+| Service Cloud | 76 | 29 | 68 | ▼ -38% | ▁█▄ | 27 (n=71) | India 26, United States 12, Philippines 5 |
+| Platform Development (Apex/LWC) | 70 | 24 | 46 | ▼ -26% | ▁█▄ | 26 (n=48) | India 31, United States 10, Italy 5 |
+| Sales Cloud | 57 | 27 | 50 | ▼ -34% | ▁█▄ | 31 (n=51) | India 21, United States 12, Romania 3 |
+| MuleSoft | 48 | 21 | 47 | ▼ -36% | ▁█▄ | 28 (n=47) | United States 20, India 13, Canada 3 |
+| Marketing Cloud | 46 | 20 | 67 | ▼ -51% | ▁█▃ | 32 (n=70) | India 11, United States 10, Brazil 4 |
+| Tableau / CRM Analytics | 45 | 13 | 32 | ▼ -29% | ▁█▄ | 27 (n=33) | United States 16, India 7, Ireland 4 |
+| Salesforce (no specific cloud) | 39 | 8 | 33 | ▼ -29% | ▁█▄ | 21 (n=35) | Unknown 10, United States 9, India 7 |
+| Revenue Cloud / CPQ | 33 | 15 | 24 | ▼ -18% | ▁█▅ | 28 (n=25) | India 11, United States 10, Ireland 2 |
+| Experience Cloud | 29 | 12 | 25 | ▼ -40% | ▁█▃ | 26 (n=27) | India 16, United States 4, France 2 |
+| Field Service | 14 | 6 | 15 | ▼ -44% | █▁ | 31 (n=15) | United States 4, India 3, United Kingdom 2 |
+| Commerce Cloud | 12 | 8 | 23 | ▼ -56% | ▁█▃ | 32 (n=23) | Canada 4, India 3, United States 3 |
+| Slack Platform | 1 | 1 | 4 | ▼ -75% | █▁ | – | United States 1 |
 
 ## 🌍 Top countries
 
 | Country | Open | Industries | Share | Top Industries clouds |
 |---|---:|---:|---:|---|
-| United States | 131 | 11 | 8% | Financial Services Cloud 4, OmniStudio / Vlocity (Industries tech) 3 |
-| India | 107 | 14 | 13% | OmniStudio / Vlocity (Industries tech) 9, Health Cloud 7 |
-| Unknown | 46 | 1 | 2% | Life Sciences Cloud 1 |
-| Mexico | 16 | 2 | 12% | OmniStudio / Vlocity (Industries tech) 2 |
-| United Kingdom | 16 | 2 | 12% | Insurance (FSC/Industries) 1, Life Sciences Cloud 1 |
-| Brazil | 13 | 2 | 15% | Life Sciences Cloud 1, Public Sector Solutions 1 |
-| Remote | 12 | 4 | 33% | OmniStudio / Vlocity (Industries tech) 2, Education Cloud 2 |
-| Ireland | 11 | 2 | 18% | Financial Services Cloud 2, OmniStudio / Vlocity (Industries tech) 2 |
-| Philippines | 11 | 1 | 9% | Automotive Cloud 1 |
-| France | 10 | 0 | 0% |  |
-| Spain | 10 | 2 | 20% | Life Sciences Cloud 2, Health Cloud 2 |
-| Canada | 10 | 0 | 0% |  |
-| Australia | 9 | 1 | 11% | Public Sector Solutions 1, OmniStudio / Vlocity (Industries tech) 1 |
-| Japan | 9 | 0 | 0% |  |
-| Sweden | 8 | 0 | 0% |  |
+| United States | 93 | 9 | 10% | Financial Services Cloud 4, Health Cloud 2 |
+| India | 73 | 11 | 15% | OmniStudio / Vlocity (Industries tech) 7, Education Cloud 3 |
+| Unknown | 30 | 2 | 7% | Life Sciences Cloud 1, Nonprofit Cloud 1 |
+| United Kingdom | 12 | 1 | 8% | Life Sciences Cloud 1 |
+| Brazil | 9 | 1 | 11% | Public Sector Solutions 1 |
+| Ireland | 9 | 0 | 0% |  |
+| Canada | 9 | 2 | 22% | Life Sciences Cloud 2, Health Cloud 2 |
+| France | 8 | 0 | 0% |  |
+| Philippines | 7 | 0 | 0% |  |
+| Remote | 7 | 0 | 0% |  |
+| Mexico | 7 | 0 | 0% |  |
+| Spain | 6 | 0 | 0% |  |
+| Italy | 6 | 0 | 0% |  |
+| Australia | 6 | 1 | 17% | OmniStudio / Vlocity (Industries tech) 1 |
+| Singapore | 6 | 0 | 0% |  |
 
 ## 🏢 Who is hiring (Industries clouds)
 
-- **OmniStudio / Vlocity (Industries tech)**: Salesforce (11), Sopra Steria (2), Guidehouse (2), Huron (1), Toyota (1)
-- **Health Cloud**: Salesforce (9), Cigna (3), AbbVie (2), Guidehouse (1)
-- **Life Sciences Cloud**: Salesforce (12), AbbVie (1), Bristol Myers Squibb (1), Merck (1)
-- **Financial Services Cloud**: Salesforce (6), West Monroe (1), Guidehouse (1)
-- **Education Cloud**: Salesforce (4), Huron (1), Guidehouse (1)
-- **Public Sector Solutions**: Guidehouse (2), Salesforce (2), Booz Allen Hamilton (1)
+- **OmniStudio / Vlocity (Industries tech)**: Salesforce (5), Sopra Steria (2), Booz Allen Hamilton (2), Huron (1)
+- **Financial Services Cloud**: Salesforce (4), West Monroe (2), Booz Allen Hamilton (2)
+- **Life Sciences Cloud**: Salesforce (2), Accenture (2), AbbVie (1), Bristol Myers Squibb (1)
+- **Health Cloud**: AbbVie (2), Accenture (2), Salesforce (1)
 - **Manufacturing Cloud**: Salesforce (3)
-- **Automotive Cloud**: Salesforce (2), Accenture (1)
+- **Automotive Cloud**: Salesforce (3)
+- **Education Cloud**: Salesforce (2), Huron (1)
+- **Consumer Goods Cloud**: Salesforce (2)
 
 ## 📊 Best job portals by country
 
 Ranked by fresh (last ~7 days) Salesforce postings, then total volume, then Industries depth. Portal counts are search-result counts — use them to compare portals, not as exact demand.
 
-**United Kingdom**: 1. Reed (536 jobs, fresh 33%, industries idx 344)
-**Spain**: 1. InfoJobs (212 jobs, fresh –, industries idx 14)
-**Colombia**: 1. Computrabajo (156 jobs, fresh –, industries idx 19)
-**Canada**: 1. Job Bank (Govt of Canada) (100 jobs, fresh 16%, industries idx 38)
-**Germany**: 1. StepStone (37 jobs, fresh 41%, industries idx 1,552)
-**Singapore**: 1. MyCareersFuture (Govt of Singapore) (37 jobs, fresh –, industries idx 15)
-**Brazil**: 1. Vagas.com.br (14 jobs, fresh –, industries idx 26,338)
+**United Kingdom**: 1. Reed (493 jobs, fresh 20%, industries idx 330)
+**Spain**: 1. InfoJobs (218 jobs, fresh –, industries idx 14)
+**Colombia**: 1. Computrabajo (157 jobs, fresh –, industries idx 17)
+**Canada**: 1. Job Bank (Govt of Canada) (108 jobs, fresh 24%, industries idx 35)
+**United Arab Emirates**: 1. Bayt (84 jobs, fresh –, industries idx 617)
+**Germany**: 1. StepStone (36 jobs, fresh 28%, industries idx 1,549)
+**Singapore**: 1. MyCareersFuture (Govt of Singapore) (36 jobs, fresh –, industries idx 13)
+**Saudi Arabia**: 1. Bayt (28 jobs, fresh –, industries idx 266)
+**Qatar**: 1. Bayt (24 jobs, fresh –, industries idx 75)
+**Brazil**: 1. Vagas.com.br (15 jobs, fresh –, industries idx 26,338)
 
 ## 🩺 Health & coverage
 
-- Companies with a working feed: **89** (workday 45, greenhouse 23, smartrecruiters 12, ashby 6, lever 3)
-- On ATS not yet collectable: successfactors 32, phenom 14, oracle_cloud 12, icims 9, avature 7, eightfold 5, taleo 4
-- No careers system detected: 190
-- Evergreen/reposted share of open postings: 8%
-- New companies discovered from portals this run: 19
-- ⚠️ Feeds that failed this run (5, auto re-detected next run): Conga, Databricks, Lucid Motors, Stripe, Veeva Systems
-- ⚠️ Portal sites not readable (46): Jooble/United States (count not found), Jooble/India (count not found), Jooble/United Kingdom (count not found), Jooble/Australia (count not found), Jooble/Germany (count not found), Jooble/Canada (count not found), Jooble/United Arab Emirates (count not found), Jooble/Singapore (count not found), Jooble/France (count not found), Jooble/Netherlands (count not found), Careerjet/United States (count not found), Careerjet/United Kingdom (count not found), Careerjet/India (count not found), Careerjet/Australia (count not found), Careerjet/Canada (count not found), Careerjet/Germany (count not found), Careerjet/Singapore (count not found), Adzuna (website)/United States (count not found), Adzuna (website)/United Kingdom (count not found), Adzuna (website)/India (count not found), Adzuna (website)/Australia (count not found), Adzuna (website)/Canada (count not found), Adzuna (website)/Germany (count not found), Adzuna (website)/Singapore (count not found), Adzuna (website)/Netherlands (count not found), Adzuna (website)/France (count not found), Naukri/India (blocked), Foundit/India (blocked), Dice/United States (count not found), Built In/United States (count not found)
-- Run time: 89.0 min
+- Companies with a working feed: **82** (workday 38, greenhouse 22, smartrecruiters 13, ashby 6, lever 3)
+- On ATS not yet collectable: successfactors 35, phenom 14, oracle_cloud 12, icims 9, avature 7, eightfold 5, taleo 4
+- No careers system detected: 205
+- Evergreen/reposted share of open postings: 11%
+- New companies discovered from portals this run: 0
+- ⚠️ Feeds that failed this run (13, auto re-detected next run): BP, Conga, Databricks, Diageo, Gilead Sciences, Huron, Johnson & Johnson, Lucid Motors, Stripe, Telstra, Thoughtworks, Unilever, Veeva Systems
+- ⚠️ Portal sites not readable (43): Jooble/United States (count not found), Jooble/India (count not found), Jooble/United Kingdom (count not found), Jooble/Australia (count not found), Jooble/Germany (count not found), Jooble/Canada (count not found), Jooble/United Arab Emirates (count not found), Jooble/Singapore (count not found), Jooble/France (count not found), Jooble/Netherlands (count not found), Careerjet/United States (count not found), Careerjet/United Kingdom (count not found), Careerjet/India (count not found), Careerjet/Australia (count not found), Careerjet/Canada (count not found), Careerjet/Germany (count not found), Careerjet/Singapore (count not found), Adzuna (website)/United States (count not found), Adzuna (website)/United Kingdom (count not found), Adzuna (website)/India (count not found), Adzuna (website)/Australia (count not found), Adzuna (website)/Canada (count not found), Adzuna (website)/Germany (count not found), Adzuna (website)/Singapore (count not found), Adzuna (website)/Netherlands (count not found), Adzuna (website)/France (count not found), Naukri/India (blocked), Foundit/India (blocked), Dice/United States (count not found), Built In/United States (count not found)
+- Run time: 75.3 min
 
 _Full interactive dashboard: download `reports/dashboard.html` from the repo and open it in a browser._

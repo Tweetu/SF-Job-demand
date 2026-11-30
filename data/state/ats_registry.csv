@@ -1,12 +1,14 @@
 name,domain,category,ats,token,method,status,checked_at
 3M,3m.com,customer_manufacturing,,,,not_found,2026-11-18
 7Summits,7summitsinc.com,partner,,,,not_found,2026-11-18
+Aargauische Kantonalbank,jobs.ch,discovered,unsupported:successfactors,,careers_page,unsupported,2026-11-30
 AB InBev,ab-inbev.com,customer_cg,greenhouse,abinbev,slug_probe,ok,2026-11-18
 ABB,abb.com,customer_manufacturing,unsupported:phenom,,careers_page,unsupported,2026-11-18
 Abbott,abbott.com,customer_health,workday,abbott|wd5|abbottcareers,careers_page,ok,2026-11-18
 AbbVie,abbvie.com,customer_lifesci,smartrecruiters,abbvie,slug_probe,ok,2026-11-18
 Accenture,accenture.com,si_global,workday,accenture|wd103|AccentureCareers,careers_page,ok,2026-11-18
 Accenture Song,accenture.com,partner,workday,accenture|wd103|AccentureCareers,careers_page,ok,2026-11-18
+Acrostak (Schweiz) AG,jobs.ch,discovered,,,,not_found,2026-11-30
 Ad Victoriam,advictoriam.com,partner,,,,not_found,2026-11-18
 Adidas,adidas-group.com,customer_retail,unsupported:successfactors,,careers_page,unsupported,2026-11-18
 Adobe,adobe.com,tech,unsupported:phenom,,careers_page,unsupported,2026-11-18
@@ -15,6 +17,7 @@ AIG,aig.com,customer_fs,workday,aig|wd1|aig,careers_page,ok,2026-11-23
 Airbnb,airbnb.com,tech,greenhouse,airbnb,slug_probe,ok,2026-11-18
 Algoworks,algoworks.com,partner,,,,not_found,2026-11-18
 Allianz,allianz.com,customer_fs,unsupported:phenom,,careers_page,unsupported,2026-11-18
+Ambit Group AG,,discovered,,,,not_found,2026-11-30
 American Express,americanexpress.com,customer_fs,unsupported:eightfold,,careers_page,unsupported,2026-11-18
 American Red Cross,redcross.org,customer_nonprofit,workday,americanredcross|wd1|American_Red_Cross_Careers,careers_page,ok,2026-11-18
 Amgen,amgen.com,customer_lifesci,unsupported:eightfold,,careers_page,unsupported,2026-11-18
@@ -32,6 +35,7 @@ Atos,atos.net,si_global,unsupported:successfactors,,careers_page,unsupported,202
 Atrium,atrium.ai,partner,,,,not_found,2026-11-18
 Aveniq AG,jobs.ch,discovered,,,,not_found,2026-11-23
 AXA,axa.com,customer_fs,unsupported:icims,,careers_page,unsupported,2026-11-18
+Axians Somnitec AG,jobs.ch,discovered,smartrecruiters,axians,slug_probe,ok,2026-11-30
 Axis Bank,axisbank.com,customer_fs,,,,not_found,2026-11-18
 Bajaj Finserv,bajajfinserv.in,customer_fs,,,,not_found,2026-11-18
 Bank of America,bankofamerica.com,customer_fs,unsupported:avature,,careers_page,unsupported,2026-11-18
@@ -40,6 +44,7 @@ Bayer,bayer.com,customer_lifesci,workday,bayer|wd103|Bayer_External_Career_Site,
 Bechtle Holding Schweiz AG,jobs.ch,discovered,,,,not_found,2026-11-23
 "Bechtle Schweiz AG, Zweigniederlassung Deutschschweiz, Mägenwil",jobs.ch,discovered,,,,not_found,2026-11-23
 Becton Dickinson,bd.com,customer_health,workday,bdx|wd1|EXTERNAL_CAREER_SITE_USA,careers_page,ok,2026-11-23
+Bedag Informatik AG,jobs.ch,discovered,,,,not_found,2026-11-30
 Bell Canada,bce.ca,customer_telecom,unsupported:successfactors,,careers_page,unsupported,2026-11-18
 Bharti Airtel,airtel.in,customer_telecom,,,,not_found,2026-11-18
 Birlasoft,birlasoft.com,si_global,unsupported:successfactors,,careers_page,unsupported,2026-11-18
@@ -47,10 +52,11 @@ BlackRock,blackrock.com,customer_fs,,,,not_found,2026-11-18
 Bluewolf,bluewolf.com,partner,,,,not_found,2026-11-18
 BMW Group,bmwgroup.com,customer_automotive,unsupported:successfactors,,careers_page,unsupported,2026-11-18
 BNP Paribas,bnpparibas.com,customer_fs,,,,not_found,2026-11-18
+BNP PARIBAS ASSET MANAGEMENT Switzerland AG,jobs.ch,discovered,,,,not_found,2026-11-30
 Booz Allen Hamilton,boozallen.com,customer_public,workday,bah|wd1|BAH_Jobs,careers_page,ok,2026-11-18
 Bosch,bosch.com,customer_manufacturing,smartrecruiters,BoschGroup,careers_page,ok,2026-11-18
 Boston Scientific,bostonscientific.com,customer_health,unsupported:eightfold,,careers_page,unsupported,2026-11-18
-BP,bp.com,customer_energy,workday,bpinternational|wd3|bpCareers,careers_page,ok,2026-11-18
+BP,bp.com,customer_energy,workday,bpinternational|wd3|bpCareers,careers_page,broken,2026-11-18
 Brex,brex.com,customer_fs,greenhouse,brex,slug_probe,ok,2026-11-18
 Bristol Myers Squibb,bms.com,customer_lifesci,workday,bristolmyerssquibb|wd5|BMS,careers_page,ok,2026-11-18
 Brite Systems,britesystems.com,partner,,,,not_found,2026-11-18
@@ -87,7 +93,7 @@ Coinbase,coinbase.com,tech,greenhouse,coinbase,slug_probe,ok,2026-11-18
 Colgate-Palmolive,colgatepalmolive.com,customer_cg,,,,not_found,2026-11-18
 Comcast,comcast.com,customer_telecom,workday,comcast|wd115|Comcast_Careers,careers_page,ok,2026-11-18
 Commonwealth Bank,commbank.com.au,customer_fs,workday,cba|wd3|CommBank_Careers,careers_page,ok,2026-11-18
-Conga,conga.com,tech,workday,apttus|wd5|External,careers_page,broken,2026-11-23
+Conga,conga.com,tech,workday,apttus|wd5|External,careers_page,broken,2026-11-30
 Copado,copado.com,tech,,,,not_found,2026-11-18
 Coursera,coursera.org,customer_education,greenhouse,coursera,slug_probe,ok,2026-11-18
 cR Kommunikation AG,jobs.ch,discovered,,,,not_found,2026-11-23
@@ -97,7 +103,7 @@ CVS Health,cvshealth.com,customer_health,unsupported:phenom,,careers_page,unsupp
 Cyntexa,cyntexa.com,partner,,,,not_found,2026-11-18
 Damco Solutions,damcogroup.com,partner,,,,not_found,2026-11-18
 Danone,danone.com,customer_cg,,,,not_found,2026-11-18
-Databricks,databricks.com,tech,greenhouse,databricks,slug_probe,broken,2026-11-23
+Databricks,databricks.com,tech,greenhouse,databricks,slug_probe,broken,2026-11-30
 DBS Bank,dbs.com,customer_fs,,,,not_found,2026-11-18
 Deere & Company,deere.com,customer_manufacturing,unsupported:successfactors,,careers_page,unsupported,2026-11-18
 Deloitte,deloitte.com,si_global,,,,not_found,2026-11-18
@@ -105,7 +111,7 @@ Delta Air Lines,delta.com,customer_travel,unsupported:avature,,careers_page,unsu
 Dentsu International Switzerland AG,jobs.ch,discovered,,,,not_found,2026-11-23
 Deutsche Bank,db.com,customer_fs,,,,not_found,2026-11-18
 Deutsche Telekom,telekom.com,customer_telecom,unsupported:eightfold,,careers_page,unsupported,2026-11-18
-Diageo,diageo.com,customer_cg,workday,diageo|wd3|Diageo_Careers,careers_page,ok,2026-11-23
+Diageo,diageo.com,customer_cg,workday,diageo|wd3|Diageo_Careers,careers_page,broken,2026-11-23
 DocuSign,docusign.com,tech,unsupported:icims,,careers_page,unsupported,2026-11-18
 Dr. Reddy's,drreddys.com,customer_lifesci,,,,not_found,2026-11-18
 Dropbox,dropbox.com,tech,greenhouse,dropbox,slug_probe,ok,2026-11-18
@@ -145,7 +151,7 @@ General Motors,gm.com,customer_automotive,greenhouse,general,slug_probe,ok,2026-
 Generali Assurances,jobs.ch,discovered,,,,not_found,2026-11-23
 Genesys,genesys.com,tech,workday,genesys|wd1|Genesys,careers_page,ok,2026-11-18
 Genpact,genpact.com,si_global,workday,genpact|wd108|External_Careers,careers_page,ok,2026-11-18
-Gilead Sciences,gilead.com,customer_lifesci,workday,gilead|wd1|gileadcareers,careers_page,ok,2026-11-18
+Gilead Sciences,gilead.com,customer_lifesci,workday,gilead|wd1|gileadcareers,careers_page,broken,2026-11-18
 Girikon,girikon.com,partner,,,,not_found,2026-11-18
 Globant,globant.com,si_global,,,,not_found,2026-11-18
 Goldman Sachs,goldmansachs.com,customer_fs,unsupported:avature,,careers_page,unsupported,2026-11-18
@@ -170,7 +176,7 @@ HSBC,hsbc.com,customer_fs,,,,not_found,2026-11-18
 HubSpot,hubspot.com,tech,,,,not_found,2026-11-18
 Humana,humana.com,customer_health,unsupported:phenom,,careers_page,unsupported,2026-11-18
 Humanis AG,jobs.ch,discovered,,,,not_found,2026-11-23
-Huron,huronconsultinggroup.com,partner,workday,huron|wd1|huroncareers,careers_page,ok,2026-11-18
+Huron,huronconsultinggroup.com,partner,workday,huron|wd1|huroncareers,careers_page,broken,2026-11-18
 Iberdrola,iberdrola.com,customer_energy,,,,not_found,2026-11-18
 IBM,ibm.com,si_global,,,,not_found,2026-11-18
 ICF,icf.com,customer_public,unsupported:phenom,,careers_page,unsupported,2026-11-18
@@ -185,9 +191,10 @@ INTEGRA Biosciences AG,jobs.ch,discovered,greenhouse,integra,slug_probe,ok,2026-
 IQVIA,iqvia.com,customer_lifesci,,,,not_found,2026-11-18
 ITC,itcportal.com,customer_cg,,,,not_found,2026-11-18
 ITech Consult AG,jobs.ch,discovered,,,,not_found,2026-11-23
-Johnson & Johnson,jnj.com,customer_lifesci,workday,jj|wd5|JJ,careers_page,ok,2026-11-18
+Johnson & Johnson,jnj.com,customer_lifesci,workday,jj|wd5|JJ,careers_page,broken,2026-11-18
 JPMorgan Chase,jpmorganchase.com,customer_fs,unsupported:oracle_cloud,,careers_page,unsupported,2026-11-18
 Kaiser Permanente,kaiserpermanente.org,customer_health,unsupported:taleo,,careers_page,unsupported,2026-11-18
+Kanadevia Inova AG,jobs.ch,discovered,,,,not_found,2026-11-30
 Kimberly-Clark,kimberly-clark.com,customer_cg,smartrecruiters,kimberlyclark,slug_probe,ok,2026-11-18
 Kizzy Consulting,kizzyconsulting.com,partner,,,,not_found,2026-11-18
 Kotak Mahindra Bank,kotak.com,customer_fs,unsupported:oracle_cloud,,careers_page,unsupported,2026-11-18
@@ -202,7 +209,7 @@ LLB - Liechtensteinische Landesbank AG,jobs.ch,discovered,,,,not_found,2026-11-2
 Lloyds Banking Group,lloydsbankinggroup.com,customer_fs,workday,lbg|wd3|lbg_Careers,careers_page,ok,2026-11-18
 Lowe's,lowes.com,customer_retail,unsupported:phenom,,careers_page,unsupported,2026-11-18
 LTIMindtree,ltimindtree.com,si_global,,,,not_found,2026-11-18
-Lucid Motors,lucidmotors.com,customer_automotive,greenhouse,lucidmotors,slug_probe,broken,2026-11-23
+Lucid Motors,lucidmotors.com,customer_automotive,greenhouse,lucidmotors,slug_probe,broken,2026-11-30
 LVMH,lvmh.com,customer_retail,smartrecruiters,lvmh,slug_probe,ok,2026-11-18
 Mahindra,mahindra.com,customer_automotive,unsupported:successfactors,,careers_page,unsupported,2026-11-18
 Marriott,marriott.com,customer_travel,unsupported:oracle_cloud,,careers_page,unsupported,2026-11-18
@@ -271,16 +278,19 @@ PwC,pwc.com,si_global,unsupported:successfactors,,careers_page,unsupported,2026-
 R. Nussbaum AG,jobs.ch,discovered,,,,not_found,2026-11-23
 RBC,rbc.com,customer_fs,unsupported:phenom,,careers_page,unsupported,2026-11-18
 Reliance Jio,jio.com,customer_telecom,,,,not_found,2026-11-18
+Ringier Medien Schweiz,jobs.ch,discovered,,,,not_found,2026-11-30
 Rivian,rivian.com,customer_automotive,unsupported:icims,,careers_page,unsupported,2026-11-18
 Robinhood,robinhood.com,customer_fs,greenhouse,robinhood,slug_probe,ok,2026-11-18
 Roche,roche.com,customer_lifesci,unsupported:phenom,,careers_page,unsupported,2026-11-18
 Rockwell Automation,rockwellautomation.com,customer_manufacturing,,,,not_found,2026-11-18
 Rogers,rogers.com,customer_telecom,unsupported:successfactors,,careers_page,unsupported,2026-11-18
+Rotzinger Transver AG,jobs.ch,discovered,,,,not_found,2026-11-30
 RUAG MRO Holding AG,jobs.ch,discovered,,,,not_found,2026-11-23
 Saasfocus,saasfocus.com,partner,,,,not_found,2026-11-18
 Safeguard Global AG,jobs.ch,discovered,,,,not_found,2026-11-23
 SAIC,saic.com,customer_public,,,,not_found,2026-11-18
-Salesforce,salesforce.com,vendor,workday,salesforce|wd12|External_Career_Site,override,ok,2026-11-23
+Salesfive Consulting AG,jobs.ch,discovered,,,,not_found,2026-11-30
+Salesforce,salesforce.com,vendor,workday,salesforce|wd12|External_Career_Site,override,ok,2026-11-30
 salesforce.com Sàrl,,discovered,,,,not_found,2026-11-23
 Sanofi,sanofi.com,customer_lifesci,,,,not_found,2026-11-18
 Santander,santander.com,customer_fs,workday,santander|wd3|SantanderCareers,careers_page,ok,2026-11-23
@@ -300,20 +310,23 @@ skybris gmbh,jobs.ch,discovered,,,,not_found,2026-11-23
 Slack,slack.com,vendor,workday,salesforce|wd12|Slack,careers_page,ok,2026-11-18
 Slalom,slalom.com,partner,,,,not_found,2026-11-18
 Snowflake,snowflake.com,tech,ashby,snowflake,slug_probe,ok,2026-11-18
+SoftwareONE Deutschland GmbH,jobs.ch,discovered,unsupported:successfactors,,careers_page,unsupported,2026-11-30
 Somedia Press AG,jobs.ch,discovered,,,,not_found,2026-11-23
 SonarSource SA,jobs.ch,discovered,lever,sonarsource,slug_probe,ok,2026-11-23
 Sonic Suisse Labs SA,jobs.ch,discovered,greenhouse,sonic,slug_probe,ok,2026-11-23
 Sontex SA,jobs.ch,discovered,,,,not_found,2026-11-23
 Sopra Steria,soprasteria.com,si_global,smartrecruiters,SopraSteria1,careers_page,ok,2026-11-18
 Southern Company,southerncompany.com,customer_energy,,,,not_found,2026-11-18
+Spitalzentrum Biel AG,jobs.ch,discovered,,,,not_found,2026-11-30
 State Farm,statefarm.com,customer_fs,unsupported:icims,,careers_page,unsupported,2026-11-18
 Stellantis,stellantis.com,customer_automotive,,,,not_found,2026-11-18
 Strategic Growth Inc,strategicgrowthinc.com,partner,,,,not_found,2026-11-18
-Stripe,stripe.com,tech,greenhouse,stripe,slug_probe,broken,2026-11-23
+Stripe,stripe.com,tech,greenhouse,stripe,slug_probe,broken,2026-11-30
 Stryker,stryker.com,customer_health,workday,stryker|wd1|StrykerCareers,careers_page,ok,2026-11-18
 Sun Pharma,sunpharma.com,customer_lifesci,unsupported:successfactors,,careers_page,unsupported,2026-11-18
 Swiss Casinos,jobs.ch,discovered,,,,not_found,2026-11-23
 Swiss Finance & Property Group AG,jobs.ch,discovered,,,,not_found,2026-11-23
+SwissP Defence AG,jobs.ch,discovered,,,,not_found,2026-11-30
 T-Mobile,t-mobile.com,customer_telecom,workday,tmobile|wd1|External,careers_page,ok,2026-11-18
 Tableau,tableau.com,vendor,,,,not_found,2026-11-18
 Takeda,takeda.com,customer_lifesci,unsupported:avature,,careers_page,unsupported,2026-11-18
@@ -322,11 +335,13 @@ Tata Consultancy Services,tcs.com,si_global,greenhouse,tcs,slug_probe,ok,2026-11
 Tata Motors,tatamotors.com,customer_automotive,unsupported:successfactors,,careers_page,unsupported,2026-11-18
 TD Bank,td.com,customer_fs,,,,not_found,2026-11-18
 Tech Mahindra,techmahindra.com,si_global,,,,not_found,2026-11-18
+Technische Betriebe Glarus Nord,jobs.ch,discovered,unsupported:successfactors,,careers_page,unsupported,2026-11-30
 Telefonica,telefonica.com,customer_telecom,unsupported:successfactors,,careers_page,unsupported,2026-11-18
-Telstra,telstra.com.au,customer_telecom,workday,telstra|wd3|Telstra_Careers,careers_page,ok,2026-11-23
+Telstra,telstra.com.au,customer_telecom,workday,telstra|wd3|Telstra_Careers,careers_page,broken,2026-11-23
 Tempobrain AG,jobs.ch,discovered,,,,not_found,2026-11-23
 Ten Fold,tenfold.com,partner,,,,not_found,2026-11-18
-Thoughtworks,thoughtworks.com,si_global,greenhouse,thoughtworks,slug_probe,ok,2026-11-18
+Thoughtworks,thoughtworks.com,si_global,greenhouse,thoughtworks,slug_probe,broken,2026-11-18
+ti&m AG,jobs.ch,discovered,,,,not_found,2026-11-30
 Tissot SA,jobs.ch,discovered,,,,not_found,2026-11-23
 Toyota,toyota.com,customer_automotive,workday,toyota|wd503|TMNA,careers_page,ok,2026-11-18
 Tquila,tquila.com,partner,,,,not_found,2026-11-18
@@ -337,7 +352,7 @@ U.S. Bank,usbank.com,customer_fs,workday,usbank|wd1|US_Bank_Careers,careers_page
 UBS,ubs.com,customer_fs,,,,not_found,2026-11-18
 "UMB AG, Zweigniederlassung Volketswil",jobs.ch,discovered,,,,not_found,2026-11-23
 UNICEF,unicef.org,customer_nonprofit,,,,not_found,2026-11-18
-Unilever,unilever.com,customer_cg,workday,unilever|wd3|Unilever_Experienced_Professionals,careers_page,ok,2026-11-23
+Unilever,unilever.com,customer_cg,workday,unilever|wd3|Unilever_Experienced_Professionals,careers_page,broken,2026-11-23
 United Airlines,united.com,customer_travel,unsupported:phenom,,careers_page,unsupported,2026-11-18
 UnitedHealth Group,unitedhealthgroup.com,customer_health,unsupported:taleo,,careers_page,unsupported,2026-11-18
 University of Michigan,umich.edu,customer_education,,,,not_found,2026-11-18
@@ -345,10 +360,11 @@ Universität Zürich,jobs.ch,discovered,,,,not_found,2026-11-23
 UST,ust.com,si_global,,,,not_found,2026-11-18
 Valtech,valtech.com,partner,greenhouse,valtech,slug_probe,ok,2026-11-18
 Vanguard,vanguard.com,customer_fs,,,,not_found,2026-11-18
-Veeva Systems,veeva.com,tech,lever,veeva,slug_probe,broken,2026-11-23
+Veeva Systems,veeva.com,tech,lever,veeva,slug_probe,broken,2026-11-30
 Vera Solutions,verasolutions.org,partner,,,,not_found,2026-11-18
 Verizon,verizon.com,customer_telecom,,,,not_found,2026-11-18
 Virtusa,virtusa.com,si_global,unsupported:taleo,,careers_page,unsupported,2026-11-18
+Viteos,jobs.ch,discovered,,,,not_found,2026-11-30
 Vodafone,vodafone.com,customer_telecom,,,,not_found,2026-11-18
 Volkswagen Group,volkswagen-group.com,customer_automotive,unsupported:successfactors,,careers_page,unsupported,2026-11-18
 Vonage,vonage.com,tech,greenhouse,vonage,slug_probe,ok,2026-11-18
@@ -358,10 +374,13 @@ Walmart,walmart.com,customer_retail,,,,not_found,2026-11-18
 Wells Fargo,wellsfargo.com,customer_fs,,,,not_found,2026-11-18
 West Monroe,westmonroe.com,partner,greenhouse,westmonroe4,careers_page,ok,2026-11-18
 Westpac,westpac.com.au,customer_fs,unsupported:oracle_cloud,,careers_page,unsupported,2026-11-18
+Wetrok AG,jobs.ch,discovered,,,,not_found,2026-11-30
 Wipro,wipro.com,si_global,unsupported:successfactors,,careers_page,unsupported,2026-11-18
 Workday,workday.com,tech,workday,workday|wd5|Workday,careers_page,ok,2026-11-18
 World Wildlife Fund,worldwildlife.org,customer_nonprofit,,,,not_found,2026-11-18
 Wunderman Thompson,wundermanthompson.com,partner,,,,not_found,2026-11-18
+yellowshark,jobs.ch,discovered,,,,not_found,2026-11-30
+Zeit AG,jobs.ch,discovered,,,,not_found,2026-11-30
 Zendesk,zendesk.com,tech,workday,zendesk|wd1|zendesk,careers_page,ok,2026-11-18
 Zensar,zensar.com,si_global,unsupported:oracle_cloud,,careers_page,unsupported,2026-11-18
 Zurich Insurance,zurich.com,customer_fs,unsupported:successfactors,,careers_page,unsupported,2026-11-18
