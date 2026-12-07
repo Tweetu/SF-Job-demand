@@ -832,3 +832,352 @@ week,run_date,cloud,country,open,new,closed
 2026-W49,2026-11-30,service_cloud,Italy,1,1,
 2026-W49,2026-11-30,data_cloud,Poland,1,1,
 2026-W49,2026-11-30,platform_dev,Poland,1,1,
+2026-W50,2026-12-07,sales_cloud,Brazil,2,,
+2026-W50,2026-12-07,sales_cloud,ALL,89,37,21
+2026-W50,2026-12-07,service_cloud,Brazil,3,,
+2026-W50,2026-12-07,service_cloud,ALL,119,39,21
+2026-W50,2026-12-07,marketing_cloud,Brazil,5,1,
+2026-W50,2026-12-07,marketing_cloud,ALL,60,23,20
+2026-W50,2026-12-07,sales_cloud,Romania,2,,1
+2026-W50,2026-12-07,service_cloud,Romania,3,,1
+2026-W50,2026-12-07,marketing_cloud,Romania,2,,
+2026-W50,2026-12-07,salesforce_general,India,4,1,3
+2026-W50,2026-12-07,salesforce_general,ALL,126,71,10
+2026-W50,2026-12-07,data_cloud,United Kingdom,5,3,1
+2026-W50,2026-12-07,data_cloud,ALL,159,79,28
+2026-W50,2026-12-07,agentforce,United Kingdom,16,9,2
+2026-W50,2026-12-07,agentforce,ALL,347,192,65
+2026-W50,2026-12-07,data_cloud,United States,67,38,2
+2026-W50,2026-12-07,agentforce,United States,164,98,9
+2026-W50,2026-12-07,platform_dev,India,39,14,9
+2026-W50,2026-12-07,platform_dev,ALL,118,53,21
+2026-W50,2026-12-07,financial_services_cloud,United States,8,2,2
+2026-W50,2026-12-07,financial_services_cloud,ALL,16,4,3
+2026-W50,2026-12-07,financial_services_cloud,Costa Rica,,,1
+2026-W50,2026-12-07,sales_cloud,Costa Rica,,,1
+2026-W50,2026-12-07,service_cloud,Costa Rica,,,1
+2026-W50,2026-12-07,experience_cloud,Costa Rica,,,1
+2026-W50,2026-12-07,experience_cloud,ALL,43,17,13
+2026-W50,2026-12-07,agentforce,Costa Rica,,,1
+2026-W50,2026-12-07,platform_dev,Costa Rica,,,1
+2026-W50,2026-12-07,service_cloud,India,36,12,9
+2026-W50,2026-12-07,sales_cloud,France,2,,
+2026-W50,2026-12-07,service_cloud,France,2,,
+2026-W50,2026-12-07,experience_cloud,France,2,,
+2026-W50,2026-12-07,marketing_cloud,France,2,,
+2026-W50,2026-12-07,platform_dev,France,3,,
+2026-W50,2026-12-07,platform_dev,Spain,3,1,
+2026-W50,2026-12-07,platform_dev,Portugal,2,,
+2026-W50,2026-12-07,mulesoft,India,25,11,2
+2026-W50,2026-12-07,mulesoft,ALL,134,71,13
+2026-W50,2026-12-07,platform_dev,Italy,9,3,
+2026-W50,2026-12-07,sales_cloud,Sweden,3,,
+2026-W50,2026-12-07,service_cloud,Sweden,3,,
+2026-W50,2026-12-07,marketing_cloud,Sweden,1,,
+2026-W50,2026-12-07,data_cloud,Sweden,4,,
+2026-W50,2026-12-07,agentforce,Sweden,4,,
+2026-W50,2026-12-07,experience_cloud,Sweden,1,,
+2026-W50,2026-12-07,revenue_cloud,Sweden,1,,
+2026-W50,2026-12-07,revenue_cloud,ALL,37,13,14
+2026-W50,2026-12-07,platform_dev,Sweden,2,,
+2026-W50,2026-12-07,salesforce_general,Sweden,3,,
+2026-W50,2026-12-07,omnistudio,India,15,5,
+2026-W50,2026-12-07,omnistudio,ALL,23,8,3
+2026-W50,2026-12-07,agentforce,India,30,10,14
+2026-W50,2026-12-07,data_cloud,France,1,,
+2026-W50,2026-12-07,mulesoft,France,5,1,
+2026-W50,2026-12-07,tableau,France,2,,
+2026-W50,2026-12-07,tableau,ALL,68,31,19
+2026-W50,2026-12-07,data_cloud,India,15,4,5
+2026-W50,2026-12-07,data_cloud,Australia,5,2,1
+2026-W50,2026-12-07,tableau,Ireland,8,3,
+2026-W50,2026-12-07,tableau,United States,36,19,8
+2026-W50,2026-12-07,tableau,India,6,2,3
+2026-W50,2026-12-07,tableau,Australia,2,2,2
+2026-W50,2026-12-07,sales_cloud,India,26,11,9
+2026-W50,2026-12-07,revenue_cloud,India,8,1,3
+2026-W50,2026-12-07,experience_cloud,India,22,9,6
+2026-W50,2026-12-07,revenue_cloud,United States,19,8,3
+2026-W50,2026-12-07,data_cloud,Ireland,5,2,
+2026-W50,2026-12-07,salesforce_general,Brazil,4,2,
+2026-W50,2026-12-07,tableau,Singapore,1,,
+2026-W50,2026-12-07,commerce_cloud,India,1,,
+2026-W50,2026-12-07,commerce_cloud,ALL,20,3,1
+2026-W50,2026-12-07,data_cloud,Brazil,2,1,1
+2026-W50,2026-12-07,marketing_cloud,India,4,1,6
+2026-W50,2026-12-07,sales_cloud,Netherlands,2,,
+2026-W50,2026-12-07,service_cloud,Netherlands,2,,
+2026-W50,2026-12-07,experience_cloud,Netherlands,1,,
+2026-W50,2026-12-07,commerce_cloud,Netherlands,1,,
+2026-W50,2026-12-07,revenue_cloud,Netherlands,1,,
+2026-W50,2026-12-07,data_cloud,Netherlands,3,1,2
+2026-W50,2026-12-07,agentforce,Netherlands,4,2,2
+2026-W50,2026-12-07,salesforce_general,United States,10,4,2
+2026-W50,2026-12-07,marketing_cloud,United States,20,10,6
+2026-W50,2026-12-07,data_cloud,New Zealand,4,2,
+2026-W50,2026-12-07,service_cloud,Philippines,5,,
+2026-W50,2026-12-07,education_cloud,India,2,,
+2026-W50,2026-12-07,education_cloud,ALL,4,,
+2026-W50,2026-12-07,revenue_cloud,Remote,,,1
+2026-W50,2026-12-07,revenue_cloud,Canada,1,1,1
+2026-W50,2026-12-07,tableau,Italy,1,,
+2026-W50,2026-12-07,tableau,United Kingdom,3,1,
+2026-W50,2026-12-07,tableau,Germany,1,,
+2026-W50,2026-12-07,tableau,Spain,2,,
+2026-W50,2026-12-07,salesforce_general,France,4,3,
+2026-W50,2026-12-07,service_cloud,United States,35,16,3
+2026-W50,2026-12-07,tableau,Brazil,,,1
+2026-W50,2026-12-07,platform_dev,United States,26,13,3
+2026-W50,2026-12-07,platform_dev,Canada,2,1,
+2026-W50,2026-12-07,service_cloud,United Kingdom,6,3,1
+2026-W50,2026-12-07,mulesoft,United States,47,21,3
+2026-W50,2026-12-07,marketing_cloud,Unknown,2,1,3
+2026-W50,2026-12-07,data_cloud,Unknown,3,1,6
+2026-W50,2026-12-07,agentforce,Unknown,26,17,11
+2026-W50,2026-12-07,health_cloud,United States,4,1,
+2026-W50,2026-12-07,health_cloud,ALL,19,8,2
+2026-W50,2026-12-07,life_sciences_cloud,United States,5,2,
+2026-W50,2026-12-07,life_sciences_cloud,ALL,16,5,2
+2026-W50,2026-12-07,sales_cloud,United States,30,16,5
+2026-W50,2026-12-07,experience_cloud,United States,10,6,2
+2026-W50,2026-12-07,commerce_cloud,United States,9,2,
+2026-W50,2026-12-07,salesforce_general,Mexico,8,7,1
+2026-W50,2026-12-07,revenue_cloud,Brazil,,,1
+2026-W50,2026-12-07,communications_cloud,United Arab Emirates,,,1
+2026-W50,2026-12-07,communications_cloud,ALL,1,,1
+2026-W50,2026-12-07,agentforce,United Arab Emirates,5,4,1
+2026-W50,2026-12-07,platform_dev,United Arab Emirates,4,3,1
+2026-W50,2026-12-07,agentforce,Remote,9,5,1
+2026-W50,2026-12-07,salesforce_general,Unknown,50,26,
+2026-W50,2026-12-07,health_cloud,India,10,6,
+2026-W50,2026-12-07,communications_cloud,India,1,,
+2026-W50,2026-12-07,agentforce,Spain,5,2,
+2026-W50,2026-12-07,financial_services_cloud,India,5,2,
+2026-W50,2026-12-07,nonprofit_cloud,Argentina,1,,
+2026-W50,2026-12-07,nonprofit_cloud,ALL,3,1,1
+2026-W50,2026-12-07,agentforce,Argentina,5,3,1
+2026-W50,2026-12-07,salesforce_general,Ireland,3,2,
+2026-W50,2026-12-07,life_sciences_cloud,India,3,1,
+2026-W50,2026-12-07,manufacturing_cloud,India,1,,1
+2026-W50,2026-12-07,manufacturing_cloud,ALL,6,1,1
+2026-W50,2026-12-07,public_sector,India,2,1,
+2026-W50,2026-12-07,public_sector,ALL,2,1,1
+2026-W50,2026-12-07,automotive_cloud,India,1,,1
+2026-W50,2026-12-07,automotive_cloud,ALL,2,1,2
+2026-W50,2026-12-07,net_zero_cloud,India,1,,
+2026-W50,2026-12-07,net_zero_cloud,ALL,1,,
+2026-W50,2026-12-07,tableau,Philippines,,,2
+2026-W50,2026-12-07,salesforce_general,Remote,4,,
+2026-W50,2026-12-07,omnistudio,United States,3,2,2
+2026-W50,2026-12-07,field_service,Poland,,,1
+2026-W50,2026-12-07,field_service,ALL,19,10,8
+2026-W50,2026-12-07,salesforce_general,Poland,,,1
+2026-W50,2026-12-07,field_service,United Kingdom,,,1
+2026-W50,2026-12-07,salesforce_general,Vietnam,,,1
+2026-W50,2026-12-07,marketing_cloud,Mexico,4,1,2
+2026-W50,2026-12-07,mulesoft,Canada,4,2,2
+2026-W50,2026-12-07,field_service,India,7,5,3
+2026-W50,2026-12-07,tableau,Japan,1,,2
+2026-W50,2026-12-07,marketing_cloud,Portugal,1,,
+2026-W50,2026-12-07,revenue_cloud,Germany,1,,
+2026-W50,2026-12-07,slack,United States,3,1,1
+2026-W50,2026-12-07,slack,ALL,3,1,1
+2026-W50,2026-12-07,marketing_cloud,Singapore,2,,
+2026-W50,2026-12-07,marketing_cloud,Switzerland,1,,
+2026-W50,2026-12-07,data_cloud,Switzerland,5,1,
+2026-W50,2026-12-07,sales_cloud,Mexico,3,,3
+2026-W50,2026-12-07,revenue_cloud,Mexico,2,1,2
+2026-W50,2026-12-07,salesforce_general,Japan,11,10,2
+2026-W50,2026-12-07,data_cloud,Belgium,,,2
+2026-W50,2026-12-07,agentforce,Belgium,,,2
+2026-W50,2026-12-07,platform_dev,Belgium,,,1
+2026-W50,2026-12-07,agentforce,Taiwan,1,,1
+2026-W50,2026-12-07,service_cloud,Argentina,3,2,
+2026-W50,2026-12-07,data_cloud,Argentina,3,2,
+2026-W50,2026-12-07,mulesoft,Argentina,1,,1
+2026-W50,2026-12-07,sales_cloud,Switzerland,1,,
+2026-W50,2026-12-07,service_cloud,Switzerland,1,,
+2026-W50,2026-12-07,agentforce,Switzerland,6,1,
+2026-W50,2026-12-07,data_cloud,Denmark,2,1,
+2026-W50,2026-12-07,agentforce,Denmark,2,1,
+2026-W50,2026-12-07,platform_dev,Denmark,2,1,
+2026-W50,2026-12-07,agentforce,Australia,6,4,3
+2026-W50,2026-12-07,platform_dev,Australia,1,1,1
+2026-W50,2026-12-07,sales_cloud,Colombia,1,,
+2026-W50,2026-12-07,service_cloud,Colombia,1,,
+2026-W50,2026-12-07,field_service,Colombia,1,,
+2026-W50,2026-12-07,agentforce,Colombia,1,,
+2026-W50,2026-12-07,field_service,Brazil,1,,
+2026-W50,2026-12-07,agentforce,Brazil,7,5,1
+2026-W50,2026-12-07,omnistudio,Mexico,3,1,
+2026-W50,2026-12-07,service_cloud,Mexico,2,,2
+2026-W50,2026-12-07,experience_cloud,Mexico,2,,2
+2026-W50,2026-12-07,agentforce,Mexico,7,3,3
+2026-W50,2026-12-07,platform_dev,Mexico,2,,1
+2026-W50,2026-12-07,field_service,United States,9,4,2
+2026-W50,2026-12-07,financial_services_cloud,Remote,1,,
+2026-W50,2026-12-07,health_cloud,Remote,2,,
+2026-W50,2026-12-07,manufacturing_cloud,Remote,1,,
+2026-W50,2026-12-07,data_cloud,Remote,5,3,
+2026-W50,2026-12-07,mulesoft,Remote,4,2,
+2026-W50,2026-12-07,mulesoft,Unknown,22,17,1
+2026-W50,2026-12-07,media_cloud,United States,2,1,
+2026-W50,2026-12-07,media_cloud,ALL,2,1,
+2026-W50,2026-12-07,financial_services_cloud,Ireland,2,,
+2026-W50,2026-12-07,health_cloud,Ireland,2,,
+2026-W50,2026-12-07,manufacturing_cloud,Ireland,2,,
+2026-W50,2026-12-07,education_cloud,Ireland,2,,
+2026-W50,2026-12-07,omnistudio,Ireland,2,,
+2026-W50,2026-12-07,service_cloud,Ireland,4,,2
+2026-W50,2026-12-07,experience_cloud,Ireland,2,,
+2026-W50,2026-12-07,agentforce,Ireland,13,8,1
+2026-W50,2026-12-07,platform_dev,Ireland,4,2,
+2026-W50,2026-12-07,mulesoft,Ireland,4,2,
+2026-W50,2026-12-07,life_sciences_cloud,Ireland,1,,
+2026-W50,2026-12-07,life_sciences_cloud,Switzerland,2,,
+2026-W50,2026-12-07,life_sciences_cloud,Italy,1,,
+2026-W50,2026-12-07,experience_cloud,Italy,1,,
+2026-W50,2026-12-07,agentforce,Italy,6,3,
+2026-W50,2026-12-07,agentforce,Israel,2,1,
+2026-W50,2026-12-07,life_sciences_cloud,United Kingdom,3,1,
+2026-W50,2026-12-07,marketing_cloud,Ireland,3,1,
+2026-W50,2026-12-07,salesforce_general,United Kingdom,8,5,
+2026-W50,2026-12-07,commerce_cloud,Unknown,4,1,
+2026-W50,2026-12-07,salesforce_general,South Korea,3,1,
+2026-W50,2026-12-07,sales_cloud,Remote,4,3,
+2026-W50,2026-12-07,service_cloud,Remote,3,2,
+2026-W50,2026-12-07,marketing_cloud,Remote,4,3,
+2026-W50,2026-12-07,commerce_cloud,Remote,1,,
+2026-W50,2026-12-07,tableau,Remote,2,1,
+2026-W50,2026-12-07,sales_cloud,Unknown,2,1,
+2026-W50,2026-12-07,service_cloud,Unknown,2,1,
+2026-W50,2026-12-07,mulesoft,Japan,2,1,1
+2026-W50,2026-12-07,revenue_cloud,Unknown,3,2,
+2026-W50,2026-12-07,agentforce,Japan,5,3,3
+2026-W50,2026-12-07,mulesoft,Brazil,2,,
+2026-W50,2026-12-07,agentforce,South Korea,3,1,
+2026-W50,2026-12-07,salesforce_general,Finland,1,,
+2026-W50,2026-12-07,field_service,Mexico,,,1
+2026-W50,2026-12-07,data_cloud,Mexico,2,1,2
+2026-W50,2026-12-07,mulesoft,Mexico,,,2
+2026-W50,2026-12-07,salesforce_general,United Arab Emirates,2,1,
+2026-W50,2026-12-07,automotive_cloud,United States,,,1
+2026-W50,2026-12-07,public_sector,Brazil,,,1
+2026-W50,2026-12-07,salesforce_general,Australia,2,1,
+2026-W50,2026-12-07,sales_cloud,South Korea,1,,
+2026-W50,2026-12-07,service_cloud,South Korea,1,,
+2026-W50,2026-12-07,marketing_cloud,South Korea,2,1,
+2026-W50,2026-12-07,data_cloud,South Korea,1,,
+2026-W50,2026-12-07,mulesoft,South Korea,1,,
+2026-W50,2026-12-07,revenue_cloud,Ireland,1,,1
+2026-W50,2026-12-07,marketing_cloud,Australia,3,2,
+2026-W50,2026-12-07,salesforce_general,Taiwan,1,,
+2026-W50,2026-12-07,mulesoft,Poland,1,,
+2026-W50,2026-12-07,marketing_cloud,Netherlands,,,1
+2026-W50,2026-12-07,platform_dev,Netherlands,1,1,1
+2026-W50,2026-12-07,mulesoft,United Kingdom,5,3,
+2026-W50,2026-12-07,nonprofit_cloud,United States,2,1,
+2026-W50,2026-12-07,experience_cloud,Romania,,,1
+2026-W50,2026-12-07,data_cloud,Romania,,,1
+2026-W50,2026-12-07,agentforce,Romania,,,1
+2026-W50,2026-12-07,platform_dev,Romania,,,1
+2026-W50,2026-12-07,health_cloud,Canada,,,2
+2026-W50,2026-12-07,life_sciences_cloud,Canada,,,2
+2026-W50,2026-12-07,service_cloud,Canada,,,1
+2026-W50,2026-12-07,data_cloud,Canada,1,1,2
+2026-W50,2026-12-07,agentforce,Canada,1,1,2
+2026-W50,2026-12-07,marketing_cloud,Canada,,,1
+2026-W50,2026-12-07,commerce_cloud,Canada,4,,
+2026-W50,2026-12-07,platform_dev,Brazil,2,1,
+2026-W50,2026-12-07,sales_cloud,United Kingdom,6,4,
+2026-W50,2026-12-07,data_cloud,Singapore,4,2,1
+2026-W50,2026-12-07,agentforce,Singapore,5,2,1
+2026-W50,2026-12-07,data_cloud,Norway,1,,1
+2026-W50,2026-12-07,agentforce,Norway,1,,1
+2026-W50,2026-12-07,platform_dev,Norway,1,,1
+2026-W50,2026-12-07,data_cloud,Portugal,1,,
+2026-W50,2026-12-07,agentforce,Portugal,1,,
+2026-W50,2026-12-07,data_cloud,Italy,5,3,
+2026-W50,2026-12-07,agentforce,France,2,2,2
+2026-W50,2026-12-07,sales_cloud,Singapore,1,,
+2026-W50,2026-12-07,service_cloud,Singapore,1,,
+2026-W50,2026-12-07,nonprofit_cloud,Unknown,,,1
+2026-W50,2026-12-07,insurance,India,1,,
+2026-W50,2026-12-07,insurance,ALL,2,1,
+2026-W50,2026-12-07,marketing_cloud,New Zealand,1,,
+2026-W50,2026-12-07,agentforce,New Zealand,1,,
+2026-W50,2026-12-07,sales_cloud,Chile,1,,
+2026-W50,2026-12-07,service_cloud,Chile,1,,
+2026-W50,2026-12-07,marketing_cloud,Chile,1,,
+2026-W50,2026-12-07,data_cloud,Chile,1,,
+2026-W50,2026-12-07,agentforce,Chile,1,,1
+2026-W50,2026-12-07,platform_dev,Switzerland,3,1,
+2026-W50,2026-12-07,consumer_goods_cloud,India,1,1,2
+2026-W50,2026-12-07,consumer_goods_cloud,ALL,2,2,2
+2026-W50,2026-12-07,sales_cloud,Japan,,,2
+2026-W50,2026-12-07,manufacturing_cloud,United States,2,1,
+2026-W50,2026-12-07,omnistudio,Australia,,,1
+2026-W50,2026-12-07,revenue_cloud,Australia,,,1
+2026-W50,2026-12-07,experience_cloud,Saudi Arabia,,,1
+2026-W50,2026-12-07,revenue_cloud,Saudi Arabia,,,1
+2026-W50,2026-12-07,agentforce,Saudi Arabia,,,1
+2026-W50,2026-12-07,platform_dev,Saudi Arabia,,,1
+2026-W50,2026-12-07,tableau,Mexico,1,1,1
+2026-W50,2026-12-07,mulesoft,Netherlands,,,1
+2026-W50,2026-12-07,service_cloud,Japan,1,1,1
+2026-W50,2026-12-07,marketing_cloud,Japan,,,1
+2026-W50,2026-12-07,commerce_cloud,Japan,,,1
+2026-W50,2026-12-07,data_cloud,Japan,,,1
+2026-W50,2026-12-07,service_cloud,Spain,1,,
+2026-W50,2026-12-07,data_cloud,Spain,2,1,
+2026-W50,2026-12-07,data_cloud,United Arab Emirates,5,4,
+2026-W50,2026-12-07,service_cloud,Italy,1,,
+2026-W50,2026-12-07,data_cloud,Poland,1,,
+2026-W50,2026-12-07,agentforce,Poland,1,,
+2026-W50,2026-12-07,platform_dev,Poland,1,,
+2026-W50,2026-12-07,tableau,Unknown,2,2,
+2026-W50,2026-12-07,mulesoft,Czech Republic,1,1,
+2026-W50,2026-12-07,sales_cloud,Ireland,1,1,
+2026-W50,2026-12-07,experience_cloud,Argentina,2,2,
+2026-W50,2026-12-07,platform_dev,Argentina,2,2,
+2026-W50,2026-12-07,platform_dev,United Kingdom,3,3,
+2026-W50,2026-12-07,platform_dev,Remote,1,1,
+2026-W50,2026-12-07,marketing_cloud,United Kingdom,2,2,
+2026-W50,2026-12-07,consumer_goods_cloud,United States,1,1,
+2026-W50,2026-12-07,data_cloud,Austria,1,1,
+2026-W50,2026-12-07,agentforce,Austria,1,1,
+2026-W50,2026-12-07,platform_dev,Austria,1,1,
+2026-W50,2026-12-07,data_cloud,Germany,2,2,
+2026-W50,2026-12-07,agentforce,Germany,2,2,
+2026-W50,2026-12-07,platform_dev,Germany,1,1,
+2026-W50,2026-12-07,data_cloud,Finland,2,2,
+2026-W50,2026-12-07,agentforce,Finland,2,2,
+2026-W50,2026-12-07,platform_dev,Finland,2,2,
+2026-W50,2026-12-07,service_cloud,Thailand,1,1,
+2026-W50,2026-12-07,agentforce,Thailand,1,1,
+2026-W50,2026-12-07,sales_cloud,Australia,1,1,
+2026-W50,2026-12-07,service_cloud,Australia,1,1,
+2026-W50,2026-12-07,mulesoft,United Arab Emirates,1,1,
+2026-W50,2026-12-07,data_cloud,South Africa,1,1,
+2026-W50,2026-12-07,agentforce,South Africa,1,1,
+2026-W50,2026-12-07,platform_dev,South Africa,1,1,
+2026-W50,2026-12-07,insurance,Mexico,1,1,
+2026-W50,2026-12-07,life_sciences_cloud,Netherlands,1,1,
+2026-W50,2026-12-07,health_cloud,Unknown,1,1,
+2026-W50,2026-12-07,salesforce_general,Saudi Arabia,2,2,
+2026-W50,2026-12-07,salesforce_general,Singapore,1,1,
+2026-W50,2026-12-07,mulesoft,Thailand,1,1,
+2026-W50,2026-12-07,mulesoft,Austria,1,1,
+2026-W50,2026-12-07,salesforce_general,Norway,1,1,
+2026-W50,2026-12-07,salesforce_general,Denmark,1,1,
+2026-W50,2026-12-07,automotive_cloud,Unknown,1,1,
+2026-W50,2026-12-07,mulesoft,Denmark,1,1,
+2026-W50,2026-12-07,mulesoft,South Africa,1,1,
+2026-W50,2026-12-07,salesforce_general,Italy,2,2,
+2026-W50,2026-12-07,mulesoft,Philippines,1,1,
+2026-W50,2026-12-07,mulesoft,Saudi Arabia,1,1,
+2026-W50,2026-12-07,salesforce_general,Colombia,1,1,
+2026-W50,2026-12-07,mulesoft,Israel,1,1,
+2026-W50,2026-12-07,field_service,France,1,1,
+2026-W50,2026-12-07,mulesoft,Australia,1,1,
+2026-W50,2026-12-07,mulesoft,Indonesia,1,1,
