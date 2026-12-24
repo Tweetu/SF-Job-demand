@@ -98,6 +98,17 @@ How to read the numbers:
 | Change the schedule | `.github/workflows/weekly.yml`, the `cron` line (time is in UTC) |
 | Run company feeds only | Actions → Run workflow → tick "Skip job-portal counts" |
 
+## Try the taxonomy on fresh postings
+
+From the repo root with the virtual environment active, run
+`PYTHONPATH=src python -m sfjobs.preview` (PowerShell: `$env:PYTHONPATH="src"; python -m sfjobs.preview`).
+
+This optional check reads the daily US sample from The [Jobs API](https://thejobsapi.com/)
+without a key. It shows which keyword hits the classifier keeps or excludes.
+For example, mentioning Salesforce in an account manager role needn't make
+it an ecosystem job. Zero matches is a valid result. The sample is for
+spot-checking the rules only and never enters weekly counts or history.
+
 ## Limits
 
 - Coverage = companies on supported hiring systems (Workday, Greenhouse, Lever, Ashby, SmartRecruiters). Companies on SuccessFactors, Taleo, iCIMS and similar are listed in the health section as "not yet collectable".
